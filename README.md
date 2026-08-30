@@ -1,5 +1,5 @@
 # FIN-3440 portfolio
-I am Louis Pilod and I am an Economics major with a Finance concentration, while being on the golf team at CalPoly.
+I am Louis Pilod and I am an Economics major with a Finance concentration at CalPoly.
 This repository contains all the assignments that I had to complete while taking a financial modelling class for excel during my first semester of my senior year at CalPoly.
 
 Folder | Assignment |
