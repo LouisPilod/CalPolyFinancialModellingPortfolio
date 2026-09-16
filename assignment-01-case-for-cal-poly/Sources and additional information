@@ -1,0 +1,2 @@
+The original workbook exceeded GitHub’s 25 MB upload limit because it contained the full underlying data and live links. To make the submission uploadable, I removed the source-data sheets and replaced linked formulas/charts with static values. As a result, the submitted charts are not interactive, but they reflect the results generated from the original workbook.
+Data source: https://collegescorecard.ed.gov/data/
